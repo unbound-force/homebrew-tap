@@ -6,25 +6,25 @@ cask "dewey" do
     end
   end
 
-  version "3.16.1"
+  version "3.16.2"
 
   on_macos do
     on_arm do
-      sha256 "b2e5150a51f080713812062d12bd262ce9b4c7f06b5a7fd2489f2028b0248e98"
+      sha256 "206ef07d838760c602a011356353f9f5b1504856f73e83e194abbe84b938b785"
       url "https://github.com/unbound-force/dewey/releases/download/v#{version}/dewey_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "53dbe8858be2e7588312679386e10282c1d035b6cbb1ee184c25e786a5c18655"
+      sha256 "2846158ff9a80b74e0ad50b671d86f6872f5efccd51e344cdf4cd0cb89d4ec79"
       url "https://github.com/unbound-force/dewey/releases/download/v#{version}/dewey_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "5b35a526ebe2e978980f04c344a6dcf2bec64c80fb490a8123f051c5e822cfdb"
+      sha256 "3c2ac7298e63372cc1564196845605eef8e76bbff513c1f03896af7653a8403a"
       url "https://github.com/unbound-force/dewey/releases/download/v#{version}/dewey_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "94ed7d2f4a2f259b2afa7616c518d169e8990e790587aa086209d7bdb9fd939f"
+      sha256 "a1434188afe11bcdadb87d11dc2aea88b8d150cbfca29301078136f2add73eab"
       url "https://github.com/unbound-force/dewey/releases/download/v#{version}/dewey_#{version}_linux_amd64.tar.gz"
     end
   end
