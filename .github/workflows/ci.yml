@@ -12,7 +12,7 @@
 #
 # macOS, because brew audits a cask's on_macos stanzas only on a Mac.
 # "Audit" is a required check on main (safe-settings in unbound-force/.github),
-# so nothing merges, by hand or by gh-hud's auto-merge, until it passes.
+# so nothing merges, by hand or by auto-merge, until it passes.
 # Release automation pushes straight to main as a repository admin, which
 # that ruleset lets bypass the check.
 name: CI
