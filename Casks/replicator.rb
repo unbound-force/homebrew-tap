@@ -6,20 +6,20 @@ cask "replicator" do
     end
   end
 
-  version "0.8.0"
+  version "0.8.1"
 
   on_macos do
     depends_on arch: :arm64
-    sha256 "7e6ac8e4e24e1c26ba9dc0da40feacab37af61401478da147f0ebf0596d272ff"
+    sha256 "292a739196d196f00f8cb009d48dcaf7c03bbfa3b1acf1baadd44a6a1f9596a5"
     url "https://github.com/unbound-force/replicator/releases/download/v#{version}/replicator_#{version}_darwin_arm64.tar.gz"
   end
   on_linux do
     on_arm do
-      sha256 "f9d9e274274e6469bf4511973b627fb9356bb6fe7a851b2e107261af17b97264"
+      sha256 "66c1d90ef7d40b9a7b347500d4a0935e374b1ccb162b94774a3fd749695660b4"
       url "https://github.com/unbound-force/replicator/releases/download/v#{version}/replicator_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "f5593f352f4e49d080f68e46b4ff5eb4c0ff8cdc0a34f2c2c76f975646c9b033"
+      sha256 "540385bdaa8bbb7db25ff3e5f7cca21d77d7b7dc0a75683a22e269efa91ec619"
       url "https://github.com/unbound-force/replicator/releases/download/v#{version}/replicator_#{version}_linux_amd64.tar.gz"
     end
   end
