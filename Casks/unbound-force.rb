@@ -8,25 +8,25 @@ cask "unbound-force" do
     end
   end
 
-  version "0.31.0"
+  version "0.32.0"
 
   on_macos do
     on_arm do
-      sha256 "f25b86e15e748cf8bc269a844d54aec29e5f3d55f3657ad666123f9ae774eb78"
+      sha256 "2fd31972ae7b6b7af37772ec41466996796dc0cc0e03353a2d18b8dc578bd14c"
       url "https://github.com/unbound-force/unbound-force/releases/download/v#{version}/unbound-force_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "ff92fcd400de7719bd1a698dcf4bed93701fbee717ffeb4d0afada17fd115a8d"
+      sha256 "3b95c1ee10eef37d94a1ad02d732cbb098f23f8b1f22988acaedf5faef61b5c1"
       url "https://github.com/unbound-force/unbound-force/releases/download/v#{version}/unbound-force_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "948c7bf51822b45a55e34ff0a8d9750b5a06a97782c1feaa357debf56bcb68cc"
+      sha256 "a44bf996c0d2997d56a59027bf44dbc777f8e0789c37d51e2eba0b1cf24d7a67"
       url "https://github.com/unbound-force/unbound-force/releases/download/v#{version}/unbound-force_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "540b1f918c88c1a5eb1bd0f5257b8b7be3391afe67bdd0d3fdc5cc13f213d864"
+      sha256 "13eefd29acb90a7d691cb7e4c8e527333c5e139644f6272765defe6c7b91f4cd"
       url "https://github.com/unbound-force/unbound-force/releases/download/v#{version}/unbound-force_#{version}_linux_amd64.tar.gz"
     end
   end
