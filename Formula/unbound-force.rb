@@ -5,12 +5,12 @@
 class UnboundForce < Formula
   desc "Unbound Force specification framework toolkit"
   homepage "https://github.com/unbound-force/unbound-force"
-  version "0.33.0"
+  version "0.34.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/unbound-force/unbound-force/releases/download/v0.33.0/unbound-force_0.33.0_darwin_amd64.tar.gz"
-      sha256 "d82d85f0668728d4b45257cb9c457a71d43ce1287233c42d5961b3ee746ea362"
+      url "https://github.com/unbound-force/unbound-force/releases/download/v0.34.0/unbound-force_0.34.0_darwin_amd64.tar.gz"
+      sha256 "7a09f975c639471674e5b6ac3c5926c0159817efc4dcedf50000580d73a668a0"
 
       define_method(:install) do
         bin.install "unbound-force"
@@ -18,8 +18,8 @@ class UnboundForce < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/unbound-force/unbound-force/releases/download/v0.33.0/unbound-force_0.33.0_darwin_arm64.tar.gz"
-      sha256 "2ac0c04676b59696df754aac0c20132efc248ece043182f2dd92315e5bf8a075"
+      url "https://github.com/unbound-force/unbound-force/releases/download/v0.34.0/unbound-force_0.34.0_darwin_arm64.tar.gz"
+      sha256 "4a4ad6bcf4a91f39b872737bbd41e5b7b57c1253fd509d4af86ee0abc790104c"
 
       define_method(:install) do
         bin.install "unbound-force"
@@ -30,16 +30,16 @@ class UnboundForce < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/unbound-force/unbound-force/releases/download/v0.33.0/unbound-force_0.33.0_linux_amd64.tar.gz"
-      sha256 "b915fd274e3a26d334aedeff61aa67d4acf45af2f83c68be25a1ff9850410509"
+      url "https://github.com/unbound-force/unbound-force/releases/download/v0.34.0/unbound-force_0.34.0_linux_amd64.tar.gz"
+      sha256 "27f1b29b5be3d4a756c56902826256bf08858b0071fc8b5f63ffdc78c7be6f17"
       define_method(:install) do
         bin.install "unbound-force"
         bin.install_symlink "unbound-force" => "uf"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/unbound-force/unbound-force/releases/download/v0.33.0/unbound-force_0.33.0_linux_arm64.tar.gz"
-      sha256 "b8429e3bba2a29763cc19617e2dd44425839d0168023193d97bf04ca59ab51b2"
+      url "https://github.com/unbound-force/unbound-force/releases/download/v0.34.0/unbound-force_0.34.0_linux_arm64.tar.gz"
+      sha256 "34c0ab13dafb9e46d2af70e5ad9bdd0c0da760003a9d83925552f3f5bed8482d"
       define_method(:install) do
         bin.install "unbound-force"
         bin.install_symlink "unbound-force" => "uf"
